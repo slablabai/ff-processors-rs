@@ -1,0 +1,74 @@
+[package]
+edition = "2021"
+name = "processors-rs"
+version = "0.7.1"
+authors = ["Akshay Ballal <arballal95@gmail.com>"]
+build = false
+autolib = false
+autobins = false
+autoexamples = false
+autotests = false
+autobenches = false
+description = "Embed anything at lightning speed"
+readme = "README.md"
+license = "Apache-2.0"
+repository = "https://github.com/StarlightSearch/EmbedAnything"
+
+[features]
+default = []
+video = []
+
+[lib]
+name = "processors_rs"
+path = "src/lib.rs"
+
+[dependencies.anyhow]
+version = "1.0.98"
+
+[dependencies.docx-parser]
+version = "0.1.1"
+
+[dependencies.docx-rust]
+version = "=0.1.8"
+
+[dependencies.htmd]
+version = "0.1.6"
+
+[dependencies.image]
+version = "0.25.6"
+
+[dependencies.pdf-extract]
+version = "0.9.0"
+
+[dependencies.pdf2image]
+version = "0.1.3"
+
+[dependencies.regex]
+version = "1.10.3"
+
+[dependencies.reqwest]
+version = "0.12.15"
+features = [
+    "json",
+    "blocking",
+    "gzip",
+    "brotli",
+    "deflate",
+]
+default-features = false
+
+[dependencies.tempfile]
+version = "3.19.1"
+
+[dependencies.text-splitter]
+version = "0.25.1"
+features = [
+    "tokenizers",
+    "markdown",
+]
+
+[dependencies.thiserror]
+version = "2.0.12"
+
+[dev-dependencies.tempdir]
+version = "0.3.7"
