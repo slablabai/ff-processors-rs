@@ -1,3 +1,4 @@
+# Modified by Fix Forward to select pdf-extract 0.12.1.
 [package]
 edition = "2021"
 name = "processors-rs"
@@ -38,7 +39,7 @@ version = "0.1.6"
 version = "0.25.6"
 
 [dependencies.pdf-extract]
-version = "0.9.0"
+version = "0.12.1"
 
 [dependencies.pdf2image]
 version = "0.1.3"
